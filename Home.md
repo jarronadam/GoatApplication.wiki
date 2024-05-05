@@ -1,5 +1,5 @@
 # Welcome to the Project Group 1 wiki!
-# CSC 315 Database Systems
+## CSC 315 Database Systems
 
 Our written initial proposal can be found [here](https://github.com/TCNJ-degoodj/project-group01/blob/main/Docs/Database%20Systems%20Project%20Group%201%20Phase%20IIb%20-%20Isabel%20DiFabio%2C%20Jarron%20Douglas%2C%20Brant%20Scialabba.pdf) 
 
