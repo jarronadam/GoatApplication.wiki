@@ -12,3 +12,5 @@ Our process of our early SQL query discussion can be found [here](https://github
 Our final queries can be found [here](https://github.com/TCNJ-degoodj/project-group01/blob/main/Docs/queries.sql)
 
 Our views can be found [here](https://github.com/TCNJ-degoodj/project-group01/blob/main/Docs/views.sql)
+
+Our final project report detailing our project can be found [here](https://github.com/TCNJ-degoodj/project-group01/blob/main/Docs/Group%201%20Project%20Report-Goat%20Database-Isabel%20DiFabio%2C%20Brant%20Scialabba%2C%20Jarron%20Douglas.pdf)
