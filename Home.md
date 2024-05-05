@@ -16,4 +16,5 @@ Our views can be found [here](https://github.com/TCNJ-degoodj/project-group01/bl
 Our final project report detailing our project can be found [here](https://github.com/TCNJ-degoodj/project-group01/blob/main/Docs/Group%201%20Project%20Report-Goat%20Database-Isabel%20DiFabio%2C%20Brant%20Scialabba%2C%20Jarron%20Douglas.pdf)
 
 Our First Project Video Link : https://youtu.be/bj_UuA6hsho
+
 Our Second Project Video Link : https://youtu.be/ba1d2R_ASNA
